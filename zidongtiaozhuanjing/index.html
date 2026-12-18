@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自动跳转精工厂_自动跳转精工厂解析_自动跳转精工厂官网</title>
+<meta name="description" content="自动跳转精工厂官方网站，提供自动跳转精工厂机制解析、跳转策略配置、落地页承接与数据监测服务，助力投放链路高效精细运营。">
+<meta name="keywords" content="自动跳转精工厂,自动跳转精工厂解析,自动跳转精工厂官网">
+<meta name="author" content="自动跳转精工厂">
+<link rel="canonical" href="https://www.auto-redirect-factory.example.com/">
+<meta property="og:title" content="自动跳转精工厂_自动跳转精工厂解析_自动跳转精工厂官网">
+<meta property="og:description" content="自动跳转精工厂官方网站，提供自动跳转精工厂机制解析、跳转策略配置、落地页承接与数据监测服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6fb2;
+  --brand-deep:#144a78;
+  --brand-soft:#e8f1fa;
+  --accent:#f08a24;
+  --accent-soft:#fdf1e2;
+  --ink:#1c2530;
+  --ink-2:#42505f;
+  --ink-3:#6b7a8b;
+  --line:#d9e2ec;
+  --bg:#f5f8fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,74,120,.10);
+  --shadow-lg:0 16px 44px rgba(20,74,120,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(48px,6vw,86px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.section-head h2{
+  font-size:clamp(22px,2.6vw,32px);
+  line-height:1.35;
+  color:var(--brand-deep);
+  letter-spacing:.5px;
+  margin-bottom:12px;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--accent),var(--brand));
+  margin-top:14px;
+}
+.section-head p{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:8px;
+}
+/* ============ header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:18px;min-height:68px;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;font-weight:800;
+  font-size:clamp(17px,1.5vw,21px);color:var(--brand-deep);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#3ea0e8);
+  color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,178,.35);
+}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{
+  padding:9px 13px;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;
+}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  background:var(--accent);color:#fff !important;font-weight:700;
+  padding:10px 18px !important;border-radius:10px !important;
+}
+.nav-cta:hover{background:#d9781a !important;color:#fff !important}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.3rem;line-height:1;
+  width:44px;height:44px;border-radius:10px;cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;align-items:stretch;
+    padding:10px 4vw 18px;gap:4px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px}
+}
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -12%,rgba(62,160,232,.30),transparent 62%),
+    radial-gradient(620px 380px at 4% 108%,rgba(240,138,36,.20),transparent 60%),
+    linear-gradient(160deg,#f2f8ff 0%,#eaf3fc 46%,#f6fafd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;
+  gap:clamp(26px,4vw,58px);align-items:center;
+  padding:clamp(44px,6vw,82px) 0;
+}
+.hero h1{
+  font-size:clamp(27px,4.1vw,50px);
+  line-height:1.24;color:var(--brand-deep);
+  letter-spacing:1px;margin:10px 0 18px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{color:var(--ink-2);font-size:clamp(15px,1.15vw,17.5px);max-width:37em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:11px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,178,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,44px);margin-top:34px;padding-top:22px;border-top:1px dashed var(--line)}
+.hero-stats strong{display:block;font-size:clamp(22px,2.4vw,30px);color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:var(--shadow-lg);border:1px solid #fff;
+}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-18px;background:#fff;border-radius:14px;
+  padding:12px 18px;box-shadow:var(--shadow);border-left:4px solid var(--accent);
+  font-size:.86rem;color:var(--ink-2);max-width:220px;
+}
+.hero-badge b{display:block;color:var(--brand-deep);font-size:1rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;padding:38px 0 54px}
+  .hero-badge{position:static;margin-top:16px;max-width:none}
+}
+/* ============ trust bar ============ */
+.trust{background:#fff;border-bottom:1px solid var(--line);padding:22px 0}
+.trust-inner{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-between;align-items:center}
+.trust-inner li{display:flex;align-items:center;gap:9px;color:var(--ink-2);font-size:.9rem}
+.trust-inner li::before{
+  content:"";width:8px;height:8px;border-radius:50%;flex:none;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+/* ============ cards ============ */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(16px,2vw,26px)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,2.2vw,28px);transition:.26s;position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bcd6ee}
+.card h3{font-size:1.12rem;color:var(--brand-deep);margin-bottom:10px;line-height:1.45}
+.card p{color:var(--ink-2);font-size:.94rem}
+.card-num{
+  font-size:.72rem;font-weight:800;letter-spacing:1px;color:var(--brand);
+  background:var(--brand-soft);display:inline-block;padding:3px 10px;border-radius:20px;margin-bottom:14px;
+}
+.card-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.35rem;font-weight:800;margin-bottom:16px;
+}
+/* ============ mechanism / timeline ============ */
+.flow{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:10px}
+.step{position:relative;padding:26px 22px 26px 22px;border-left:3px solid var(--line)}
+.step:first-child{border-left-color:var(--brand)}
+.step:hover{border-left-color:var(--accent)}
+.step b{display:block;color:var(--accent);font-size:.78rem;letter-spacing:2px;margin-bottom:6px}
+.step h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:8px}
+.step p{font-size:.92rem;color:var(--ink-2)}
+/* ============ filter ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  margin-bottom:26px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+}
+.search-box{display:flex;flex:1 1 240px;gap:8px}
+.search-box input{
+  flex:1;min-width:0;padding:11px 15px;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{outline:2px solid rgba(31,111,178,.35);border-color:var(--brand)}
+.tag-btn{
+  padding:8px 16px;border-radius:20px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-hint{font-size:.86rem;color:var(--ink-3);margin-bottom:18px}
+.no-result{display:none;text-align:center;padding:36px;color:var(--ink-3);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+.solution-card .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.chip{font-size:.76rem;background:var(--brand-soft);color:var(--brand-deep);padding:3px 10px;border-radius:20px;font-weight:600}
+.solution-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:20px;padding:6px 14px;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c96a0c;font-weight:700}
+/* ============ compare table ============ */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.93rem}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f9fcff}
+tbody tr:last-child td{border-bottom:none}
+td:first-child{font-weight:600;color:var(--ink)}
+/* ============ case ============ */
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.26s;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case-body{padding:20px}
+.case-body h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:8px}
+.case-body p{font-size:.9rem;color:var(--ink-2)}
+.case-tag{font-size:.74rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+/* ============ faq ============ */
+.faq{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fbfdff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:18px 54px 18px 20px;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  cursor:pointer;position:relative;line-height:1.6;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.4rem;font-weight:400;color:var(--brand);transition:.25s;
+}
+.faq-item.open .faq-q::after{content:"−";color:var(--accent)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.open .faq-a{max-height:420px}
+.faq-a p{padding:0 20px 20px;color:var(--ink-2);font-size:.94rem}
+/* ============ cta ============ */
+.cta-section{
+  background:linear-gradient(135deg,var(--brand-deep),#1f6fb2 62%,#2f8bcf);
+  color:#fff;text-align:center;border-radius:0;
+}
+.cta-section h2{color:#fff;font-size:clamp(22px,2.8vw,34px);margin-bottom:14px}
+.cta-section p{color:#d6e8f7;max-width:44em;margin:0 auto 26px}
+.cta-section .btn-primary{background:var(--accent);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.cta-section .btn-primary:hover{background:#d9781a}
+.cta-section .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-section .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+/* ============ footer ============ */
+.site-footer{background:#122c44;color:#b9cbdb;padding:clamp(40px,5vw,64px) 0 26px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(22px,3vw,40px)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:16px;letter-spacing:.5px}
+.site-footer a{color:#b9cbdb}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:9px}
+.footer-brand .logo{color:#fff;margin-bottom:14px}
+.footer-brand p{max-width:30em;color:#9db4c8}
+.footer-bottom{
+  margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:.84rem;color:#8ea7bd;
+}
+.footer-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.mini-btn{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);color:#fff;
+  border-radius:9px;padding:8px 14px;font-size:.84rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.2)}
+.mini-btn.done{background:var(--accent);border-color:var(--accent);font-weight:700}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+/* ============ back to top & toast ============ */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);display:none;place-items:center;z-index:70;transition:.25s;
+}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:#122c44;color:#fff;padding:12px 22px;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow-lg);
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* ============ reveal ============ */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="自动跳转精工厂 首页">
+      <span class="logo-mark" aria-hidden="true">跳</span>
+      <span>自动跳转精工厂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">平台简介</a>
+      <a href="#mechanism">跳转机制</a>
+      <a href="#solutions">策略方案</a>
+      <a href="#compare">能力对比</a>
+      <a href="#cases">实践案例</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">预约演示</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">AUTO REDIRECT FACTORY</span>
+        <h1 id="heroTitle">自动跳转精工厂：让每一次<em>跳转</em>都有据可依</h1>
+        <p class="hero-lead">
+          自动跳转精工厂围绕跳转链路做精细化运营，从访问识别、策略命中到落地页承接与数据回传，形成可配置、可监测、可复盘的完整闭环。无论是多渠道投放分流、地域与终端适配，还是活动页面的落地承接，自动跳转精工厂都以稳定的规则引擎与清晰的报表，帮助团队把跳转这件事做得更准、更快、更省心。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">查看策略方案</a>
+          <a class="btn btn-ghost" href="#mechanism">了解跳转机制</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36ms</strong><span>平均跳转响应</span></div>
+          <div><strong>99.95%</strong><span>链路可用率</span></div>
+          <div><strong>18+</strong><span>可组合分流维度</span></div>
+          <div><strong>7×24</strong><span>策略巡检</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="自动跳转精工厂链路示意，电路板与数据传输节点体现跳转策略调度" width="900" height="640" loading="eager">
+        <div class="hero-badge">
+          <b>规则引擎 v4.2</b>
+          多条件组合命中，优先级冲突自动裁决
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust" aria-label="平台服务承诺">
+    <div class="container">
+      <ul class="trust-inner">
+        <li>策略配置可视化</li>
+        <li>跳转日志可追溯</li>
+        <li>多端自适应承接</li>
+        <li>数据回传标准化</li>
+        <li>异常链路自动降级</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">平台简介</span>
+        <h2 id="introTitle">自动跳转精工厂是什么</h2>
+        <p>自动跳转精工厂是一套面向跳转链路的精细化配置与运营体系，把“跳到哪里、为什么跳、跳得怎么样”拆解成可管理的能力模块。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <span class="card-num">01</span>
+          <h3>统一入口，规则集中管理</h3>
+          <p>自动跳转精工厂将分散在各处的跳转规则收拢到同一控制台，按业务线、活动周期、渠道来源分组维护，避免规则散落导致的重复配置与相互覆盖，修改记录逐条留存，交接时一目了然。</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-num">02</span>
+          <h3>多维识别，命中更精准</h3>
+          <p>系统在跳转前完成终端类型、操作系统、网络环境、地域归属、来源参数等维度的识别，自动跳转精工厂据此匹配最合适的落地目标。识别过程在毫秒级完成，用户几乎感知不到等待。</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-num">03</span>
+          <h3>可控降级，链路更稳定</h3>
+          <p>当目标地址响应异常或超时，自动跳转精工厂会按预设顺序切换到备用地址，并记录触发原因。降级策略支持按小时段、按渠道单独设定，避免单一节点问题影响整体承接效果。</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-num">04</span>
+          <h3>数据闭环，复盘有依据</h3>
+          <p>每一次跳转都会生成结构化记录，包含命中规则、识别维度、耗时与结果状态。自动跳转精工厂把这些记录汇总成趋势视图，帮助运营团队判断哪类策略更有效，哪条链路需要优化。</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-num">05</span>
+          <h3>多角色协作，权限清晰</h3>
+          <p>策略编辑、发布审核、数据查看分属不同权限层级，自动跳转精工厂支持按项目授权，重要规则的变更需要二次确认，减少误操作带来的风险，也让跨团队协作更有秩序。</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-num">06</span>
+          <h3>轻量接入，平滑迁移</h3>
+          <p>自动跳转精工厂提供标准化的接入说明与示例配置，既有短链、二维码、活动页链接都可逐步迁移。接入过程按阶段推进，先小流量验证，再逐步放量，降低切换成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MECHANISM -->
+  <section class="section flow" id="mechanism" aria-labelledby="mechTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">跳转机制</span>
+        <h2 id="mechTitle">一次自动跳转的完整旅程</h2>
+        <p>自动跳转精工厂把跳转过程拆成四个连续环节，每个环节都有独立的判断逻辑与记录点，便于定位问题与持续优化。</p>
+      </div>
+      <div class="timeline reveal">
+        <div class="step">
+          <b>STEP 01</b>
+          <h3>请求接入与参数解析</h3>
+          <p>访问请求进入自动跳转精工厂后，系统先解析来源参数、标识串与附加信息，去除无效字符并校验完整性，为后续规则匹配准备干净的输入数据。</p>
+        </div>
+        <div class="step">
+          <b>STEP 02</b>
+          <h3>环境识别与画像补充</h3>
+          <p>在不影响加载速度的前提下，自动跳转精工厂识别终端与网络环境，并结合历史访问特征补充上下文，让规则判断不只看“这一次”，也参考“以往几次”。</p>
+        </div>
+        <div class="step">
+          <b>STEP 03</b>
+          <h3>规则匹配与优先级裁决</h3>
+          <p>多条规则可能同时满足条件，自动跳转精工厂按权重、生效时间与优先级依次裁决，输出唯一目标地址，并记录本次命中的规则编号，方便事后核对。</p>
+        </div>
+        <div class="step">
+          <b>STEP 04</b>
+          <h3>目标承接与结果回传</h3>
+          <p>目标地址返回后，自动跳转精工厂完成跳转并回传结果状态。若目标异常，则触发备用链路，同时把异常信息写入日志，供运维人员及时跟进处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS with search & filter -->
+  <section class="section" id="solutions" aria-labelledby="solTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">策略方案</span>
+        <h2 id="solTitle">按场景选择的自动跳转精工厂方案</h2>
+        <p>不同业务对跳转的诉求并不相同。以下方案覆盖常见的使用场景，可通过关键词搜索与标签筛选快速定位。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索方案</label>
+          <input type="search" id="searchInput" placeholder="搜索方案名称或适用场景，例如：地域、终端、活动" autocomplete="off">
+          <button class="btn btn-primary" type="button" id="searchBtn" style="padding:11px 20px">搜索</button>
+        </div>
+        <button class="tag-btn active" data-tag="all" type="button">全部</button>
+        <button class="tag-btn" data-tag="渠道" type="button">渠道分流</button>
+        <button class="tag-btn" data-tag="终端" type="button">终端适配</button>
+        <button class="tag-btn" data-tag="地域" type="button">地域调度</button>
+        <button class="tag-btn" data-tag="活动" type="button">活动承接</button>
+      </div>
+      <p class="result-hint" id="resultHint">当前展示 6 个方案</p>
+
+      <div class="grid-3" id="solutionGrid">
+        <article class="card solution-card reveal" data-tags="渠道 活动" data-text="多渠道投放分流 来源参数识别 活动落地承接">
+          <h3>多渠道投放分流方案</h3>
+          <p>按来源参数把不同渠道的访问分配到各自的落地页面，避免互相干扰。自动跳转精工厂支持为每个渠道设置独立的备用地址与观察指标，投放调整时无需改动主链接。</p>
+          <div class="meta"><span class="chip">渠道</span><span class="chip">活动</span></div>
+          <div class="foot"><span style="font-size:.82rem;color:var(--ink-3)">适用：多平台同步投放</span><button class="like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">126</span></button></div>
+        </article>
+
+        <article class="card solution-card reveal" data-tags="终端" data-text="终端适配 移动端与桌面端识别 响应式落地">
+          <h3>终端适配跳转方案</h3>
+          <p>识别移动端、桌面端与平板设备，分别指向针对性的页面形态。自动跳转精工厂会记录识别结果与跳转去向，便于核对不同终端上的承接表现是否一致。</p>
+          <div class="meta"><span class="chip">终端</span></div>
+          <div class="foot"><span style="font-size:.82rem;color:var(--ink-3)">适用：多端体验差异明显</span><button class="like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">98</span></button></div>
+        </article>
+
+        <article class="card solution-card reveal" data-tags="地域" data-text="地域调度 区域地址分配 就近承接">
+          <h3>地域就近调度方案</h3>
+          <p>按访问所属区域分配就近的承接节点，缩短链路耗时。自动跳转精工厂提供区域维度的跳转统计，帮助判断哪些区域的策略需要进一步细化。</p>
+          <div class="meta"><span class="chip">地域</span></div>
+          <div class="foot"><span style="font-size:.82rem;color:var(--ink-3)">适用：区域化运营</span><button class="like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">87</span></button></div>
+        </article>
+
+        <article class="card solution-card reveal" data-tags="活动 渠道" data-text="活动承接 限时页面跳转 过期自动切换">
+          <h3>限时活动承接方案</h3>
+          <p>为活动页面设定生效时间段，到期后自动跳转精工厂会把访问平滑切换到常规页面或预告页，避免出现空白页，也减少人工值守的成本。</p>
+          <div class="meta"><span class="chip">活动</span><span class="chip">渠道</span></div>
+          <div class="foot"><span style="font-size:.82rem;color:var(--ink-3)">适用：周期性活动</span><button class="like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">143</span></button></div>
+        </article>
+
+        <article class="card solution-card reveal" data-tags="终端 地域" data-text="弱网降级 备用地址切换 网络环境识别">
+          <h3>弱网与异常降级方案</h3>
+          <p>针对网络环境不稳定的访问，自动跳转精工厂优先选择更轻量的目标页面，并在超时后快速切换备用地址，把等待时间控制在可接受范围内。</p>
+          <div class="meta"><span class="chip">终端</span><span class="chip">地域</span></div>
+          <div class="foot"><span style="font-size:.82rem;color:var(--ink-3)">适用：链路稳定性要求高</span><button class="like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">71</span></button></div>
+        </article>
+
+        <article class="card solution-card reveal" data-tags="渠道 活动 终端" data-text="二维码与短链统一跳转 物料一致性 落地协调">
+          <h3>二维码与短链统一方案</h3>
+          <p>线下物料上的二维码、线上分享的短链都可指向同一入口，由自动跳转精工厂按环境与来源统一下发目标，修改去向时无需重新印刷或重新分发。</p>
+          <div class="meta"><span class="chip">渠道</span><span class="chip">终端</span></div>
+          <div class="foot"><span style="font-size:.82rem;color:var(--ink-3)">适用：线上线下同源</span><button class="like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">112</span></button></div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的方案，换个关键词试试，或点击“全部”查看所有方案。</div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="section" id="compare" aria-labelledby="cmpTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">能力对比</span>
+        <h2 id="cmpTitle">自动跳转精工厂与传统跳转方式的差异</h2>
+        <p>把跳转当作可运营的能力来建设，与仅仅设置一个固定跳转地址，在长期使用中的差别会逐渐显现。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption class="sr-only">自动跳转精工厂与传统跳转方式能力对比</caption>
+          <thead>
+            <tr><th scope="col">对比维度</th><th scope="col">自动跳转精工厂</th><th scope="col">传统固定跳转</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>目标管理</td><td>多目标集中维护，可批量调整与分组</td><td>每次修改需逐条处理，容易遗漏</td></tr>
+            <tr><td>识别维度</td><td>终端、地域、来源、网络等多维组合</td><td>通常仅支持单一条件</td></tr>
+            <tr><td>异常处理</td><td>自动降级到备用地址并记录原因</td><td>目标异常时访问中断</td></tr>
+            <tr><td>数据记录</td><td>结构化日志，支持趋势与分布查看</td><td>缺少统一记录，复盘依赖人工</td></tr>
+            <tr><td>协作方式</td><td>分角色权限，变更可审核</td><td>依靠人工沟通，责任边界模糊</td></tr>
+            <tr><td>上线效率</td><td>模板化配置，常见场景快速复用</td><td>每次从零配置，耗时较长</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="section" id="cases" aria-labelledby="caseTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">实践案例</span>
+        <h2 id="caseTitle">自动跳转精工厂在不同团队中的用法</h2>
+        <p>以下为脱敏后的使用场景整理，重点呈现策略思路与落地过程，供同类业务参考。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case reveal">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="数据分析看板示例，用于自动跳转精工厂的跳转结果趋势观察" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <span class="case-tag">零售行业</span>
+            <h3>大促期间的多渠道承接</h3>
+            <p>团队把多个平台的入口统一接入自动跳转精工厂，按来源分配承接页面，并在活动结束后自动切换到常规页。整个过程无需重新分发链接，调整时间从半天缩短到十几分钟。</p>
+          </div>
+        </article>
+        <article class="case reveal">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="移动设备与桌面设备并列展示，体现自动跳转精工厂的终端适配能力" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <span class="case-tag">内容平台</span>
+            <h3>多端体验的统一协调</h3>
+            <p>移动端与桌面端页面结构差异较大，团队通过自动跳转精工厂分别指向对应版本，并设置统一的备用地址。上线后跨端访问的错误反馈明显减少，排查问题也更有依据。</p>
+          </div>
+        </article>
+        <article class="case reveal">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="团队协作场景，体现自动跳转精工厂中多角色权限与协作流程" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <span class="case-tag">服务团队</span>
+            <h3>跨团队协作的规则治理</h3>
+            <p>多个小组共用同一批入口，过去经常出现规则冲突。引入自动跳转精工厂后，按项目划分权限并设置发布审核，规则变更前可先比对影响范围，冲突情况显著下降。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于自动跳转精工厂的常见问题</h2>
+        <p>整理使用过程中被问得较多的几个问题，帮助快速建立基本认知。</p>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">自动跳转精工厂会影响页面打开速度吗？</button>
+        <div class="faq-a"><p>跳转判断在服务端与边缘节点完成，识别与规则匹配的耗时通常控制在毫秒级。自动跳转精工厂还会对高频规则做缓存处理，并优先选择距离访问者更近的节点响应，因此在正常网络环境下感知差异很小。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">规则设置错误时可以快速回退吗？</button>
+        <div class="faq-a"><p>可以。自动跳转精工厂为每次发布保留版本记录，支持一键回退到上一个稳定版本。回退操作同样会记录操作人与时间，便于后续复核。对于影响范围较大的规则，建议先在小流量范围内验证再全量生效。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">已有短链和二维码需要重新制作吗？</button>
+        <div class="faq-a"><p>不需要重新制作。把既有入口的解析地址接入自动跳转精工厂即可，原有短链和二维码保持不变。后续调整去向时在控制台完成，物料无需重新印刷或分发，这也是自动跳转精工厂被较多团队采用的原因之一。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">跳转记录会保存多久？</button>
+        <div class="faq-a"><p>自动跳转精工厂默认提供较长时间段的记录查询，明细与汇总视图分别保留。团队可以按需导出指定区间的数据用于分析。若涉及更长的留存需求，可在项目设置中单独调整保存周期。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">多人协作时如何避免相互覆盖？</button>
+        <div class="faq-a"><p>自动跳转精工厂按项目与角色划分权限，编辑、审核与查看相互分离。同一条规则在同一时间只允许一个编辑会话提交，提交前会提示与其他规则的潜在冲突，确认后方可发布，从而减少相互覆盖的情况。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断某条策略是否值得继续使用？</button>
+        <div class="faq-a"><p>建议结合自动跳转精工厂提供的命中次数、耗时分布与结果状态综合判断。若某条规则长期命中极少，或命中后异常比例偏高，就应考虑合并或下线。定期做这类梳理，可以让规则库保持精简有效。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-section" id="contact" aria-labelledby="ctaTitle">
+    <div class="container">
+      <h2 id="ctaTitle">让自动跳转精工厂接管你的跳转链路</h2>
+      <p>从一条规则开始，逐步把分散的跳转入口收拢起来。我们提供配置说明、场景模板与迁移建议，帮助团队平稳完成过渡，并把跳转数据真正用起来。</p>
+      <div class="hero-actions" style="justify-content:center">
+        <button class="btn btn-primary" type="button" id="ctaBtn">预约演示</button>
+        <a class="btn btn-ghost" href="#intro">返回平台简介</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="自动跳转精工厂 首页">
+          <span class="logo-mark" aria-hidden="true">跳</span>
+          <span>自动跳转精工厂</span>
+        </a>
+        <p>专注于跳转链路的精细化配置与运营，让每一次访问都能落到合适的位置。自动跳转精工厂持续打磨规则引擎与数据视图，为团队提供稳定、清晰、可复盘的跳转能力。</p>
+        <div class="footer-actions">
+          <button class="mini-btn" type="button" id="copyLinkBtn">复制本页链接</button>
+          <button class="mini-btn" type="button" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#mechanism">跳转机制</a></li>
+          <li><a href="#solutions">策略方案</a></li>
+          <li><a href="#compare">能力对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#cases">实践案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约演示</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>工作日 09:00 - 18:00</li>
+          <li>邮箱：hello@auto-redirect-factory.example.com</li>
+          <li>地址：创新产业园 B 座 7 层</li>
+          <li>关键词：自动跳转精工厂</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 自动跳转精工厂 · 保留所有权利</span>
+      <span>自动跳转精工厂解析 · 自动跳转精工厂官网 · 跳转策略与数据监测</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "自动跳转精工厂",
+      "url": "https://www.auto-redirect-factory.example.com/",
+      "description": "自动跳转精工厂官方网站，提供跳转机制解析、策略配置、落地页承接与数据监测服务。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "自动跳转精工厂",
+      "url": "https://www.auto-redirect-factory.example.com/",
+      "description": "专注于自动跳转链路精细化配置与运营的服务品牌。",
+      "email": "hello@auto-redirect-factory.example.com",
+      "foundingDate": "2021",
+      "areaServed": "CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function () {
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.innerWidth <= 900) {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2400);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.solution-card'));
+  var resultHint = document.getElementById('resultHint');
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    resultHint.textContent = '当前展示 ' + visible + ' 个方案';
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tagBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      tagBtns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  function runSearch() {
+    applyFilter();
+    if (searchInput.value.trim() !== '') {
+      showToast('已按关键词筛选策略方案');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); runSearch(); }
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      num = liked ? num + 1 : Math.max(0, num - 1);
+      numEl.textContent = num;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.innerHTML = (liked ? '♥ 已标记 ' : '♡ 有用 ') + '<span class="like-num">' + num + '</span>';
+      /* 重新绑定数字元素引用 */
+      var freshNum = btn.querySelector('.like-num');
+      if (freshNum) freshNum.textContent = num;
+      if (liked) showToast('已标记为有用，感谢反馈');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function () {
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function (other) {
+        if (other !== item) {
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  copyLinkBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    function done() {
+      copyLinkBtn.textContent = '已复制';
+      copyLinkBtn.classList.add('done');
+      showToast('本页链接已复制到剪贴板');
+      setTimeout(function () {
+        copyLinkBtn.textContent = '复制本页链接';
+        copyLinkBtn.classList.remove('done');
+      }, 2200);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch (e) { showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({
+        title: '自动跳转精工厂',
+        text: '自动跳转精工厂：让每一次跳转都有据可依',
+        url: window.location.href
+      }).catch(function () {});
+    } else {
+      showToast('可复制页面链接后分享给同事');
+    }
+  });
+
+  /* ---------- 预约演示 ---------- */
+  var ctaBtn = document.getElementById('ctaBtn');
+  ctaBtn.addEventListener('click', function () {
+    showToast('演示预约已登记，我们会尽快与您联系');
+    ctaBtn.textContent = '已登记预约';
+    ctaBtn.style.opacity = '.8';
+    setTimeout(function () {
+      ctaBtn.textContent = '预约演示';
+      ctaBtn.style.opacity = '';
+    }, 3000);
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 滚动入场 ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['intro', 'mechanism', 'solutions', 'compare', 'cases', 'faq', 'contact'];
+  var linkMap = {};
+  navLinks.querySelectorAll('a').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (href && href.charAt(0) === '#') linkMap[href.slice(1)] = a;
+  });
+  if ('IntersectionObserver' in window) {
+    var navIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          Object.keys(linkMap).forEach(function (k) {
+            linkMap[k].classList.remove('active');
+          });
+          var link = linkMap[en.target.id];
+          if (link && !link.classList.contains('nav-cta')) link.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (id) {
+      var sec = document.getElementById(id);
+      if (sec) navIo.observe(sec);
+    });
+  }
+})();
+</script>
+</body>
+</html>
